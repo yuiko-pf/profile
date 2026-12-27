@@ -2,13 +2,78 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>私の自己紹介</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>佐藤 優衣子 | 自己紹介サイト</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="card">
-    <h1>山田 太郎</h1>
-    <p>Web制作を勉強中です！趣味は音楽とカフェ巡りです。</p>
-    <a href="https://example.com">SNSを見る</a>
+
+  <div class="container">
+    <!-- プロフィール（ヘッダー） -->
+          <header class="profile-header">
+      <div class="hero-gallery">
+        <!-- 1枚目の写真 -->
+        <img src="S_12.jpg" alt="プロフィール写真1" class="hero-photo">
+        <!-- 2枚目の写真 -->
+        <img src="S_14.jpg" alt="プロフィール写真2" class="hero-photo">
+        <!-- 3枚目の写真 -->
+        <img src="S_13.jpg" alt="プロフィール写真3" class="hero-photo">
+      </div>
+
+      <div class="profile-info">
+        <h1 class="name">佐藤 優衣子</h1>
+        <p class="tagline">演奏活動 / ピアノ講師</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/yuiko__sn?hvrq=MTQxMTdwMW00dTRwdw==" class="btn btn-outline">Instagram</a>
+        </div>
+      </div>
+    </header>
+
+
+    <!-- 自己紹介セクション -->
+    <section class="section">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        神奈川県出身。
+        現在昭和音楽大学大学院ピアノ科に在学中。<br>
+        第12回日本バッハコンクール全国大会高校生部門金賞。浜の風コンクール2021カテゴリーD<高校生>最優秀賞、2022カテゴリーE<大学生・一般>最優秀賞、2023カテゴリーE<大学生・一般>最優秀賞受賞。
+        第25回ショパンコンクールin Asia 大学生部門にてアジア大会に出場。また、テアトロ・ジーリオ・ショウワで開催されたフレッシュ・アーティスト・シリーズ③にて、モーツァルトピアノ協奏曲第24番k.491をテアトロ・ジーリオ・ショウワ・オーケストラと共演。これまでにピアノを三谷温、黒岩悠、大須賀かおりの各氏に師事。<br>
+        現在ホテルでの演奏や室内楽などの演奏活動を行う。
+      </p>
+    </section>
+
+    <!-- 趣味・好きなこと（写真付きカード） -->
+    <section class="section">
+      <h2 class="section-title">Information</h2>
+      <div class="grid">
+        <div class="card">
+          <!-- ↓あとで自分の写真に書き換え -->
+          <img src="山王病院.jpg" alt="カフェ巡り">
+          <div class="card-body">
+            <h3>クリスマスコンサート</h3>
+            <p>日時：2026年12月25日(金)</p>
+            <p>&emsp;&emsp;&emsp;18:15開演(19:00終演予定)</p>
+            <p>会場：山王病院1階アトリウム</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <!-- ↓あとで自分の写真に書き換え -->
+          <img src="ランチタイム.png" alt="音楽鑑賞">
+          <div class="card-body">
+            <h3>ランチタイムコンサート</h3>
+            <p>日時：2027年1月8日(金)</p>
+            <p>&emsp;&emsp;&emsp;11:45開場/12:15開演(12:45終演予定)</p>
+            <p>会場：横浜市港北公会堂ホール</p>        
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <p>&copy; 2026 Sato Yuiko</p>
+    </footer>
   </div>
+
 </body>
+</html>
